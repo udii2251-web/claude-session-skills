@@ -1,0 +1,8 @@
+# 示例文件（仅供参考，实际使用时删除）
+examples/
+
+# 可选：忽略session上下文文件（根据团队需求决定）
+# .claude/sessions/
+
+# 可选：忽略lessons文件（建议提交，团队共享经验）
+# .claude/lessons.md
